@@ -1,6 +1,6 @@
 # Introdução
 
-Olá! Se você veio a este repositório, é porque provavelmente viu minha publicação no linkdin, esse trabalho foi inteiramente feito em parceria com a Giovanna dos Santos Silva (ela tbm possuí github) e estamos cursando Ciências da Computação.
+Olá! Se você veio a este repositório, é porque provavelmente viu minha publicação no linkedin, esse trabalho foi inteiramente feito em parceria com a Giovanna dos Santos Silva (ela tbm possuí github) e estamos cursando Ciências da Computação.
 
 `Qual a motivação de terem feito o trabalho?`
 
